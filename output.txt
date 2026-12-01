@@ -1,0 +1,11 @@
+Enter student name:E Shwetha
+Enter USN:2CS020
+Enter course:CSE
+Enter marks:50
+
+----Student Details---
+Name: E Shwetha
+USN: 2CS020
+Course: CSE
+Marks: 50
+PS C:\Users\SHWETHA> 
