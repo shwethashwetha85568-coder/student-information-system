@@ -1,0 +1,10 @@
+student={}
+student["name"]=input("Enter student name:")
+student["usn"]=input("Enter USN:")
+student["course"]=input("Enter course:")
+student["marks"]=int(input("Enter marks:"))
+print("\n----Student Details---")
+print("Name:",student["name"])
+print("USN:",student["usn"])
+print("Course:",student["course"])
+print("Marks:",student["marks"])
